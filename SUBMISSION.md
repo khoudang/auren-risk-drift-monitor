@@ -2,7 +2,7 @@
 
 **What it is:** an external, zero-dependency Python agent that calls the live AUREN Risk API (`https://auren-api-8yrq.onrender.com/risk`) for three portfolios on a schedule, stores every response in a local SQLite history, and reports how the risk score / volatility / max drawdown **drift between runs** instead of showing a single one-shot snapshot.
 
-Repo: `<link sau khi publish>`
+Repo: https://github.com/khoudang/auren-risk-drift-monitor
 
 ### Verified against production (not mocked)
 
@@ -26,7 +26,7 @@ Second run re-scores the same portfolios against the stored snapshots and report
 ### Reproduction
 
 ```bash
-git clone <repo>
+git clone https://github.com/khoudang/auren-risk-drift-monitor
 cd auren-demo
 python auren_risk_monitor.py --html dashboard.html   # stdlib only, no pip install
 ```
